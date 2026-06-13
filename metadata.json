@@ -1,0 +1,6 @@
+{
+  "name": "HBO API",
+  "description": "Sovereign Web3 premium media platform layer & decentralized streaming API network console",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
